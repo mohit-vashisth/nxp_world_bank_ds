@@ -1,0 +1,10 @@
+pandas
+numpy
+plotly
+streamlit
+scipy
+pycountry
+openpyxl
+jupyter
+ipykernel
+nbformat

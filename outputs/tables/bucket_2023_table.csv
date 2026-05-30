@@ -1,0 +1,218 @@
+country_code,country_name,life_expectancy_total,rank,bucket
+MCO,Monaco,86.372,1.0,Very high life expectancy
+SMR,San Marino,85.706,2.0,Very high life expectancy
+HKG,"Hong Kong SAR, China",85.2473170731707,3.0,Very high life expectancy
+LIE,Liechtenstein,84.5951219512195,4.0,Very high life expectancy
+CHE,Switzerland,84.1560975609756,5.0,Very high life expectancy
+PYF,French Polynesia,84.07,6.0,Very high life expectancy
+JPN,Japan,84.0412195121951,7.0,Very high life expectancy
+AND,Andorra,84.041,8.0,Very high life expectancy
+ESP,Spain,83.9341463414634,9.0,Very high life expectancy
+GIB,Gibraltar,83.553,10.0,Very high life expectancy
+KOR,"Korea, Rep.",83.4292682926829,11.0,Very high life expectancy
+MLT,Malta,83.3560975609756,12.0,Very high life expectancy
+ITA,Italy,83.3512195121951,13.0,Very high life expectancy
+SWE,Sweden,83.309756097561,14.0,Very high life expectancy
+LUX,Luxembourg,83.309756097561,15.0,Very high life expectancy
+ISR,Israel,83.1951219512195,16.0,Very high life expectancy
+KWT,Kuwait,83.1878048780488,17.0,Very high life expectancy
+MAC,"Macao SAR, China",83.1804878048781,18.0,Very high life expectancy
+SGP,Singapore,83.0975609756098,19.0,Very high life expectancy
+AUS,Australia,83.0512195121951,20.0,Very high life expectancy
+NOR,Norway,83.0121951219512,21.0,Very high life expectancy
+FRO,Faroe Islands,82.9521195121951,22.0,Very high life expectancy
+ARE,United Arab Emirates,82.909,23.0,Very high life expectancy
+FRA,France,82.8317073170732,24.0,Very high life expectancy
+IRL,Ireland,82.8073170731707,25.0,Very high life expectancy
+ISL,Iceland,82.4560975609756,26.0,Very high life expectancy
+BEL,Belgium,82.4,27.0,Very high life expectancy
+QAT,Qatar,82.368,28.0,Very high life expectancy
+PRT,Portugal,82.3292682926829,29.0,Very high life expectancy
+BMU,Bermuda,82.309,30.0,Very high life expectancy
+SVN,Slovenia,81.9292682926829,31.0,Very high life expectancy
+NLD,Netherlands,81.8634146341464,32.0,Very high life expectancy
+AUT,Austria,81.7926829268293,33.0,Very high life expectancy
+NZL,New Zealand,81.7585365853659,34.0,Very high life expectancy
+DNK,Denmark,81.7536585365854,35.0,Very high life expectancy
+GRC,Greece,81.7365853658537,36.0,Very high life expectancy
+PRI,Puerto Rico (US),81.69,37.0,Very high life expectancy
+CYP,Cyprus,81.648,38.0,Very high life expectancy
+CAN,Canada,81.6263414634146,39.0,Very high life expectancy
+FIN,Finland,81.5853658536585,40.0,Very high life expectancy
+BHR,Bahrain,81.284,41.0,Very high life expectancy
+GBR,United Kingdom,81.2380975609756,42.0,Very high life expectancy
+CHL,Chile,81.167,43.0,Very high life expectancy
+CHI,Channel Islands,81.1,44.0,Very high life expectancy
+DEU,Germany,81.0414634146342,45.0,High life expectancy
+MDV,Maldives,81.041,46.0,High life expectancy
+IMN,Isle of Man,80.999,47.0,High life expectancy
+CRI,Costa Rica,80.799,48.0,High life expectancy
+VIR,Virgin Islands (U.S.),80.519512195122,49.0,High life expectancy
+CYM,Cayman Islands,80.358,50.0,High life expectancy
+MAF,St. Martin (French part),80.224,51.0,High life expectancy
+OMN,Oman,80.031,52.0,High life expectancy
+CZE,Czechia,79.8268292682927,53.0,High life expectancy
+ALB,Albania,79.602,54.0,High life expectancy
+PAN,Panama,79.594,55.0,High life expectancy
+MNP,Northern Mariana Islands,78.808,56.0,High life expectancy
+EST,Estonia,78.7926829268293,57.0,High life expectancy
+NCL,New Caledonia,78.766,58.0,High life expectancy
+SAU,Saudi Arabia,78.732,59.0,High life expectancy
+HRV,Croatia,78.4731707317073,60.0,High life expectancy
+USA,United States,78.3853658536585,61.0,High life expectancy
+POL,Poland,78.2585365853659,62.0,High life expectancy
+URY,Uruguay,78.138,63.0,High life expectancy
+SVK,Slovak Republic,78.119512195122,64.0,High life expectancy
+CUB,Cuba,78.085,65.0,High life expectancy
+XKX,Kosovo,78.033,66.0,High life expectancy
+TCA,Turks and Caicos Islands,78.008,67.0,High life expectancy
+CHN,China,77.953,68.0,High life expectancy
+BIH,Bosnia and Herzegovina,77.85,69.0,High life expectancy
+LBN,Lebanon,77.817,70.0,High life expectancy
+JOR,Jordan,77.814,71.0,High life expectancy
+PER,Peru,77.74,72.0,High life expectancy
+COL,Colombia,77.725,73.0,High life expectancy
+IRN,"Iran, Islamic Rep.",77.654,74.0,High life expectancy
+ATG,Antigua and Barbuda,77.598,75.0,High life expectancy
+MNE,Montenegro,77.5878048780488,76.0,High life expectancy
+LKA,Sri Lanka,77.483,77.0,High life expectancy
+ARM,Armenia,77.4658536585366,78.0,High life expectancy
+ARG,Argentina,77.395,79.0,High life expectancy
+ECU,Ecuador,77.392,80.0,High life expectancy
+LTU,Lithuania,77.290243902439,81.0,High life expectancy
+VGB,British Virgin Islands,77.276,82.0,High life expectancy
+GUM,Guam,77.209,83.0,High life expectancy
+TUR,Turkiye,77.156,84.0,High life expectancy
+CUW,Curacao,76.8,85.0,High life expectancy
+MYS,Malaysia,76.657,86.0,High life expectancy
+HUN,Hungary,76.5707317073171,87.0,High life expectancy
+TUN,Tunisia,76.508,88.0,Medium life expectancy
+THA,Thailand,76.412,89.0,Medium life expectancy
+ROU,Romania,76.4048780487805,90.0,Medium life expectancy
+SXM,Sint Maarten (Dutch part),76.371,91.0,Medium life expectancy
+ABW,Aruba,76.353,92.0,Medium life expectancy
+DZA,Algeria,76.261,93.0,Medium life expectancy
+BRB,Barbados,76.178,94.0,Medium life expectancy
+SRB,Serbia,76.1414634146341,95.0,Medium life expectancy
+CPV,Cabo Verde,76.059,96.0,Medium life expectancy
+BRA,Brazil,75.848,97.0,Medium life expectancy
+BGR,Bulgaria,75.7560975609756,98.0,Medium life expectancy
+LVA,Latvia,75.4268292682927,99.0,Medium life expectancy
+SYC,Seychelles,75.419512195122,100.0,Medium life expectancy
+BRN,Brunei Darussalam,75.327,101.0,Medium life expectancy
+MKD,North Macedonia,75.3160975609756,102.0,Medium life expectancy
+MAR,Morocco,75.313,103.0,Medium life expectancy
+GRD,Grenada,75.205,104.0,Medium life expectancy
+MEX,Mexico,75.069,105.0,Medium life expectancy
+NIC,Nicaragua,74.947,106.0,Medium life expectancy
+BGD,Bangladesh,74.672,107.0,Medium life expectancy
+VNM,Viet Nam,74.588,108.0,Medium life expectancy
+BHS,"Bahamas, The",74.552,109.0,Medium life expectancy
+GEO,Georgia,74.496,110.0,Medium life expectancy
+AZE,Azerbaijan,74.429,111.0,Medium life expectancy
+KAZ,Kazakhstan,74.402,112.0,Medium life expectancy
+BLR,Belarus,74.1837804878049,113.0,Medium life expectancy
+PRY,Paraguay,73.844,114.0,Medium life expectancy
+DOM,Dominican Republic,73.72,115.0,Medium life expectancy
+PRK,"Korea, Dem. People's Rep.",73.642,116.0,Medium life expectancy
+SUR,Suriname,73.631,117.0,Medium life expectancy
+BLZ,Belize,73.566,118.0,Medium life expectancy
+TTO,Trinidad and Tobago,73.49,119.0,Medium life expectancy
+UKR,Ukraine,73.422,120.0,Medium life expectancy
+MUS,Mauritius,73.4121951219512,121.0,Medium life expectancy
+RUS,Russian Federation,73.2546341463415,122.0,Medium life expectancy
+BTN,Bhutan,72.975,123.0,Medium life expectancy
+TON,Tonga,72.895,124.0,Medium life expectancy
+HND,Honduras,72.884,125.0,Medium life expectancy
+ASM,American Samoa,72.852,126.0,Medium life expectancy
+LCA,St. Lucia,72.697,127.0,Medium life expectancy
+GTM,Guatemala,72.602,128.0,Medium life expectancy
+VEN,"Venezuela, RB",72.514,129.0,Medium life expectancy
+UZB,Uzbekistan,72.388,130.0,Medium life expectancy
+IRQ,Iraq,72.324,131.0,Low life expectancy
+KGZ,Kyrgyz Republic,72.2487804878049,132.0,Low life expectancy
+KNA,St. Kitts and Nevis,72.145,133.0,Low life expectancy
+MNG,Mongolia,72.1224390243902,134.0,Low life expectancy
+SYR,Syrian Arab Republic,72.12,135.0,Low life expectancy
+SLV,El Salvador,72.099,136.0,Low life expectancy
+IND,India,72.003,137.0,Low life expectancy
+TJK,Tajikistan,71.79,138.0,Low life expectancy
+WSM,Samoa,71.698,139.0,Low life expectancy
+EGY,"Egypt, Arab Rep.",71.633,140.0,Low life expectancy
+JAM,Jamaica,71.479,141.0,Low life expectancy
+VUT,Vanuatu,71.477,142.0,Low life expectancy
+VCT,St. Vincent and the Grenadines,71.23,143.0,Low life expectancy
+MDA,Moldova,71.198,144.0,Low life expectancy
+IDN,Indonesia,71.146,145.0,Low life expectancy
+DMA,Dominica,71.132,146.0,Low life expectancy
+GRL,Greenland,70.9724390243902,147.0,Low life expectancy
+KHM,Cambodia,70.668,148.0,Low life expectancy
+SLB,Solomon Islands,70.528,149.0,Low life expectancy
+NPL,Nepal,70.354,150.0,Low life expectancy
+GUY,Guyana,70.18,151.0,Low life expectancy
+TKM,Turkmenistan,70.073,152.0,Low life expectancy
+PHL,Philippines,69.833,153.0,Low life expectancy
+STP,Sao Tome and Principe,69.718,154.0,Low life expectancy
+LBY,Libya,69.339,155.0,Low life expectancy
+YEM,"Yemen, Rep.",69.295,156.0,Low life expectancy
+PLW,Palau,69.269,157.0,Low life expectancy
+BWA,Botswana,69.163,158.0,Low life expectancy
+LAO,Lao PDR,68.964,159.0,Low life expectancy
+SEN,Senegal,68.683,160.0,Low life expectancy
+ERI,Eritrea,68.624,161.0,Low life expectancy
+BOL,Bolivia,68.581,162.0,Low life expectancy
+MRT,Mauritania,68.484,163.0,Low life expectancy
+GAB,Gabon,68.337,164.0,Low life expectancy
+UGA,Uganda,68.252,165.0,Low life expectancy
+RWA,Rwanda,67.785,166.0,Low life expectancy
+TLS,Timor-Leste,67.689,167.0,Low life expectancy
+PAK,Pakistan,67.649,168.0,Low life expectancy
+NAM,Namibia,67.385,169.0,Low life expectancy
+MWI,Malawi,67.353,170.0,Low life expectancy
+FJI,Fiji,67.316,171.0,Low life expectancy
+ETH,Ethiopia,67.315,172.0,Low life expectancy
+FSM,"Micronesia, Fed. Sts.",67.198,173.0,Low life expectancy
+TUV,Tuvalu,67.105,174.0,Very low life expectancy
+TZA,Tanzania,66.995,175.0,Very low life expectancy
+MHL,Marshall Islands,66.945,176.0,Very low life expectancy
+MMR,Myanmar,66.889,177.0,Very low life expectancy
+COM,Comoros,66.777,178.0,Very low life expectancy
+KIR,Kiribati,66.473,179.0,Very low life expectancy
+ZMB,Zambia,66.349,180.0,Very low life expectancy
+SDN,Sudan,66.331,181.0,Very low life expectancy
+ZAF,South Africa,66.139,182.0,Very low life expectancy
+PNG,Papua New Guinea,66.134,183.0,Very low life expectancy
+AFG,Afghanistan,66.035,184.0,Very low life expectancy
+DJI,Djibouti,65.987,185.0,Very low life expectancy
+GMB,"Gambia, The",65.86,186.0,Very low life expectancy
+COG,"Congo, Rep.",65.772,187.0,Very low life expectancy
+GHA,Ghana,65.498,188.0,Very low life expectancy
+PSE,West Bank and Gaza,65.17,189.0,Very low life expectancy
+HTI,Haiti,64.936,190.0,Very low life expectancy
+AGO,Angola,64.617,191.0,Very low life expectancy
+SWZ,Eswatini,64.123,192.0,Very low life expectancy
+GNB,Guinea-Bissau,64.085,193.0,Very low life expectancy
+GNQ,Equatorial Guinea,63.707,194.0,Very low life expectancy
+CMR,Cameroon,63.7,195.0,Very low life expectancy
+BDI,Burundi,63.651,196.0,Very low life expectancy
+KEN,Kenya,63.646,197.0,Very low life expectancy
+MDG,Madagascar,63.632,198.0,Very low life expectancy
+MOZ,Mozambique,63.611,199.0,Very low life expectancy
+ZWE,Zimbabwe,62.775,200.0,Very low life expectancy
+TGO,Togo,62.74,201.0,Very low life expectancy
+LBR,Liberia,62.163,202.0,Very low life expectancy
+NRU,Nauru,62.109,203.0,Very low life expectancy
+CIV,Cote d'Ivoire,61.944,204.0,Very low life expectancy
+COD,"Congo, Dem. Rep.",61.895,205.0,Very low life expectancy
+SLE,Sierra Leone,61.786,206.0,Very low life expectancy
+NER,Niger,61.183,207.0,Very low life expectancy
+BFA,Burkina Faso,61.092,208.0,Very low life expectancy
+BEN,Benin,60.774,209.0,Very low life expectancy
+GIN,Guinea,60.74,210.0,Very low life expectancy
+MLI,Mali,60.439,211.0,Very low life expectancy
+SOM,"Somalia, Fed. Rep.",58.816,212.0,Very low life expectancy
+SSD,South Sudan,57.617,213.0,Very low life expectancy
+CAF,Central African Republic,57.408,214.0,Very low life expectancy
+LSO,Lesotho,57.375,215.0,Very low life expectancy
+TCD,Chad,55.069,216.0,Very low life expectancy
+NGA,Nigeria,54.462,217.0,Very low life expectancy

@@ -1,0 +1,22 @@
+bucket_1960,bucket_2023,count,source_label,target_label,source,target
+Very high life expectancy,Very high life expectancy,30,Very high life expectancy (1960),Very high life expectancy (2023),0,5
+Very high life expectancy,High life expectancy,9,Very high life expectancy (1960),High life expectancy (2023),0,6
+Very high life expectancy,Medium life expectancy,4,Very high life expectancy (1960),Medium life expectancy (2023),0,7
+High life expectancy,Very high life expectancy,8,High life expectancy (1960),Very high life expectancy (2023),1,5
+High life expectancy,High life expectancy,17,High life expectancy (1960),High life expectancy (2023),1,6
+High life expectancy,Medium life expectancy,14,High life expectancy (1960),Medium life expectancy (2023),1,7
+High life expectancy,Low life expectancy,4,High life expectancy (1960),Low life expectancy (2023),1,8
+Medium life expectancy,Very high life expectancy,3,Medium life expectancy (1960),Very high life expectancy (2023),2,5
+Medium life expectancy,High life expectancy,9,Medium life expectancy (1960),High life expectancy (2023),2,6
+Medium life expectancy,Medium life expectancy,14,Medium life expectancy (1960),Medium life expectancy (2023),2,7
+Medium life expectancy,Low life expectancy,13,Medium life expectancy (1960),Low life expectancy (2023),2,8
+Medium life expectancy,Very low life expectancy,4,Medium life expectancy (1960),Very low life expectancy (2023),2,9
+Low life expectancy,Very high life expectancy,2,Low life expectancy (1960),Very high life expectancy (2023),3,5
+Low life expectancy,High life expectancy,4,Low life expectancy (1960),High life expectancy (2023),3,6
+Low life expectancy,Medium life expectancy,8,Low life expectancy (1960),Medium life expectancy (2023),3,7
+Low life expectancy,Low life expectancy,15,Low life expectancy (1960),Low life expectancy (2023),3,8
+Low life expectancy,Very low life expectancy,14,Low life expectancy (1960),Very low life expectancy (2023),3,9
+Very low life expectancy,High life expectancy,4,Very low life expectancy (1960),High life expectancy (2023),4,6
+Very low life expectancy,Medium life expectancy,3,Very low life expectancy (1960),Medium life expectancy (2023),4,7
+Very low life expectancy,Low life expectancy,11,Very low life expectancy (1960),Low life expectancy (2023),4,8
+Very low life expectancy,Very low life expectancy,25,Very low life expectancy (1960),Very low life expectancy (2023),4,9
